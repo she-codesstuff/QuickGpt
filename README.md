@@ -4,6 +4,10 @@ A fullstack AI chatbot with a genuine RAG (Retrieval-Augmented Generation) featu
 upload your own documents, then ask questions and get answers grounded in *your*
 content with source citations — not just a wrapper around an LLM API.
 
+## Deployment
+https://quick-o3pwz1ljh-geethaaa373-2991s-projects.vercel.app/
+
+
 ## Stack
 - **Backend:** FastAPI, SQLAlchemy (SQLite), JWT auth (python-jose + passlib/bcrypt),
   sentence-transformers embeddings, FAISS vector search, OpenAI-compatible LLM client
